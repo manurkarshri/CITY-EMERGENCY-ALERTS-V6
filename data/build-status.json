@@ -4,7 +4,7 @@
     "version": "6.0.0-production-stabilization",
     "milestone": "Production Stabilization Update 1",
     "status": "healthy",
-    "buildTime": "2026-11-30T23:57:49.335Z",
+    "buildTime": "2026-12-01T15:04:59.608Z",
     "note": "Production-stabilized app shell with decision, environmental and journey intelligence",
     "alerts": 0,
     "incidents": 0,
