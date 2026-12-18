@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-17T20:54:52.462Z",
+  "generatedAt": "2026-12-18T00:09:47.714Z",
   "status": "healthy",
   "situation": {
     "snapshot": "Heavy rainfall may affect travel in parts of Pune District. Khadakwasla Dam related river conditions may affect downstream areas. Avoid riverbanks.",
     "weather": {
-      "generatedAt": "2026-12-17T20:54:52.508Z",
+      "generatedAt": "2026-12-18T00:09:47.767Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -59,7 +59,7 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-17T20:54:52.509Z",
+      "generatedAt": "2026-12-18T00:09:47.769Z",
       "riskLevel": "Elevated",
       "impacts": [
         "3 area(s) have elevated rain-related travel impact.",
@@ -106,7 +106,7 @@
         "timeline": {
           "state": "developing",
           "note": "Khadakwasla Dam release is high.",
-          "updatedAt": "2026-12-17T20:54:52.508Z"
+          "updatedAt": "2026-12-18T00:09:47.768Z"
         },
         "evidence": [
           {
@@ -144,7 +144,7 @@
         "timeline": {
           "state": "monitoring",
           "note": "Pawna Dam release is elevated.",
-          "updatedAt": "2026-12-17T20:54:52.509Z"
+          "updatedAt": "2026-12-18T00:09:47.768Z"
         },
         "evidence": [
           {
@@ -161,7 +161,7 @@
       }
     ],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-17T20:54:52.509Z",
+      "generatedAt": "2026-12-18T00:09:47.769Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -172,7 +172,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-17T20:54:52.509Z",
+      "generatedAt": "2026-12-18T00:09:47.768Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -253,7 +253,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-17T20:54:52.509Z",
+      "generatedAt": "2026-12-18T00:09:47.769Z",
       "mode": "on-demand",
       "relevantDomains": [],
       "infrastructure": {
@@ -296,7 +296,7 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-17T20:54:52.552Z",
+        "generatedAt": "2026-12-18T00:09:47.818Z",
         "bestRoute": {
           "id": "kharadi-hinjawadi-nh48",
           "label": "Kharadi to Hinjawadi via NH48",
@@ -443,7 +443,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-17T20:54:52.552Z",
+        "generatedAt": "2026-12-18T00:09:47.818Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -542,7 +542,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-17T20:54:52.552Z",
+        "generatedAt": "2026-12-18T00:09:47.819Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
